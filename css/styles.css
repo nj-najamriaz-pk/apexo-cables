@@ -210,7 +210,7 @@ form .btn{grid-column:1/-1;justify-content:center;border:0;cursor:pointer}
 /* ---------- Footer ---------- */
 footer{background:var(--navy-900);color:#9fb1c6;padding:72px 0 0}
 .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
-.foot-brand img{width:150px;border-radius:12px;background:var(--white);padding:8px;margin-bottom:16px}
+.foot-brand img{width:150px;height:auto;border-radius:12px;background:var(--white);padding:8px;margin-bottom:16px}
 .foot-brand p{font-size:.92rem;max-width:300px}
 footer h3{color:var(--white);font-size:1rem;margin-bottom:16px}
 footer ul{list-style:none;display:grid;gap:10px;font-size:.92rem}
