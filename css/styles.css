@@ -34,7 +34,7 @@ img{max-width:100%;display:block}
 .center{text-align:center;margin-inline:auto}
 .center .eyebrow{justify-content:center}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:600;font-size:.95rem;transition:transform .2s,box-shadow .2s,background .2s}
-.btn-primary{background:linear-gradient(135deg,#a8561f,#8a4318);color:var(--white);box-shadow:0 8px 24px rgba(200,116,58,.35)}
+.btn-primary{background:linear-gradient(135deg,#dc8c52,#c8743a);color:var(--navy-900);box-shadow:0 8px 24px rgba(200,116,58,.35)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 28px rgba(200,116,58,.45)}
 .btn-ghost{border:1.5px solid rgba(255,255,255,.35);color:var(--white)}
 .btn-ghost:hover{background:rgba(255,255,255,.1)}
@@ -63,7 +63,8 @@ header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdro
 .has-drop:hover .dropdown,.has-drop:focus-within .dropdown{opacity:1;visibility:visible;transform:translateY(0)}
 .dropdown a{display:block;padding:9px 12px;border-radius:8px;font-size:.9rem;color:var(--ink)}
 .dropdown a:hover{background:var(--bg);color:var(--blue)}
-.nav-cta{margin-left:10px;padding:11px 20px;font-size:.9rem}
+.menu > li > a.nav-cta{margin-left:10px;padding:11px 20px;font-size:.9rem;color:var(--navy-900);font-weight:600}
+.menu > li > a.nav-cta:hover{background:linear-gradient(135deg,#dc8c52,#c8743a);color:var(--navy-900)}
 #nav-toggle{display:none}
 .burger{display:none;cursor:pointer;width:44px;height:44px;border-radius:10px;align-items:center;justify-content:center;border:1px solid var(--line)}
 .burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--navy-800);position:relative;transition:.25s}
@@ -240,7 +241,7 @@ footer a:hover{color:var(--copper-light)}
   #nav-toggle:checked + .burger span::before{top:0;transform:rotate(45deg)}
   #nav-toggle:checked + .burger span::after{top:0;transform:rotate(-45deg)}
   .dropdown{position:static;opacity:1;visibility:visible;transform:none;box-shadow:none;border:0;padding:0 0 0 14px}
-  .nav-cta{margin:10px 0 0;justify-content:center}
+  .menu > li > a.nav-cta{margin:10px 0 0;justify-content:center}
   .hero .container{grid-template-columns:1fr;padding:80px 0 120px}
   .hero-visual{height:auto;padding:20px 0}
   .hero-boxes{height:auto;aspect-ratio:520/440}
