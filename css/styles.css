@@ -49,7 +49,7 @@ img{max-width:100%;display:block}
 header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:78px}
 .brand{display:flex;align-items:center;gap:12px}
-.brand img{height:76px;width:auto;mix-blend-mode:multiply;margin:-6px 0}
+.brand img{height:64px;width:auto}
 .brand-text{display:flex;flex-direction:column;line-height:1}
 .brand-text strong{font-family:'D-DIN',sans-serif;font-size:1.45rem;color:var(--navy-800);letter-spacing:.01em}
 .brand-text strong em{font-style:normal;color:var(--blue)}
